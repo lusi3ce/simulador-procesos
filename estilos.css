@@ -1,0 +1,38 @@
+body {
+	font-family: sans-serif; 
+	background: #f0f2f5;
+	margin: 0; 
+}
+header {
+	background: #2c3e50;
+	color white;
+	padding: 20px;
+	text-align: center; 
+}
+
+#tablero { 
+	display: flex;
+	justify-content: space-between; 
+	padding: 20px; 
+	gap: 10px;
+}
+
+.columna {
+	background: #e2e8f0;
+	border-radius: 8px;
+	width: 24%;
+	min-height: 400px;
+	padding: 10px;
+}
+.contenedor {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+.proceso-card {
+	padding: 10px;
+	border-radius: 5px;
+	color: white;
+	font-weight: bold;
+	transition: all 0.5s ease; /* esta la duración de la animación*/
+}
